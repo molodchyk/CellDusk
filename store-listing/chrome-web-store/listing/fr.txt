@@ -1,0 +1,23 @@
+Passez une feuille Excel en mode sombre. Pour vérifier la couleur d’origine d’une cellule, maintenez simplement un bouton enfoncé.
+
+CellDusk ajoute un mode sombre à Excel pour le web. Seul l’affichage du classeur dans votre navigateur change. Le fichier, les couleurs à l’impression et l’affichage des autres utilisateurs restent intacts.
+
+Choisissez votre affichage
+
+• Sombre transforme la feuille et le ruban. L’aspect des remplissages, des graphiques et des images change également.
+• Ruban seul assombrit la barre d’outils et conserve les couleurs de la feuille. Pratique si vous utilisez des codes couleur pour les délais ou les priorités.
+• Original désactive le filtre.
+
+Vous voulez vérifier quel statut est en rouge ? Maintenez le bouton en forme d’œil enfoncé avec la souris, la barre d’espace ou la touche Entrée. Seul l’onglet actif reprend ses couleurs d’origine. Relâchez pour retrouver votre thème.
+
+Choisissez Graphite, Bleu marine, Pin ou Noir. Avec « Suivre le système », les couleurs d’origine reviennent lorsque le système passe en mode clair. Vous pouvez aussi définir des raccourcis clavier dans Chrome pour changer d’affichage.
+
+Premiers pas
+
+Ouvrez ou rechargez un classeur dans Excel en ligne, puis cliquez sur CellDusk. Le menu affiche un petit exemple avec des données fictives. Vos préférences s’appliquent aux classeurs compatibles et sont enregistrées automatiquement dans ce profil Chrome.
+
+Certaines vues intégrées n’ont pas de ruban. Le contraste élevé du système reste prioritaire. CellDusk fonctionne dans Chrome sur ordinateur et ne modifie pas l’application de bureau Excel.
+
+Gratuit et open source. Aucun compte CellDusk, abonnement, affichage publicitaire ou suivi d’utilisation. L’extension fonctionne localement sans lire les valeurs des cellules ni envoyer votre classeur. À la suppression, un formulaire facultatif vous permet de donner votre avis.
+
+CellDusk est un projet indépendant sans affiliation avec Microsoft.

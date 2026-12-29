@@ -1,0 +1,23 @@
+Escureça uma planilha do Excel e segure um botão para conferir a cor original de uma célula.
+
+O CellDusk adiciona o modo escuro ao Excel na Web. Só muda a aparência da pasta de trabalho no seu navegador. O arquivo, as cores de impressão e a visualização das outras pessoas continuam iguais.
+
+Escolha o que escurecer
+
+• Escuro muda a planilha e a faixa de opções. Também muda a aparência de preenchimentos, gráficos e imagens.
+• Só a faixa escurece a barra de ferramentas e mantém as cores originais da planilha. Use essa opção quando as cores indicarem prazos, prioridades ou avisos.
+• Original desativa o filtro.
+
+Quer confirmar qual status está em vermelho? Mantenha o botão do olho pressionado com o mouse, a barra de espaço ou a tecla Enter. Só a guia atual volta às cores originais. Solte para recuperar o tema escolhido.
+
+Escolha Grafite, Azul-marinho, Pinho ou Preto. Com “Seguir o sistema”, as cores originais voltam quando o sistema entra no modo claro. Você também pode configurar atalhos de teclado no Chrome para alternar entre as visualizações.
+
+Como começar
+
+Abra ou recarregue uma pasta de trabalho no Excel Online e clique em CellDusk. O menu exibe uma pequena planilha com dados fictícios. Suas preferências valem para as pastas de trabalho compatíveis e são salvas automaticamente neste perfil do Chrome.
+
+Algumas exibições incorporadas não têm faixa de opções. O alto contraste do sistema tem prioridade. O CellDusk funciona no Chrome para computador e não altera o aplicativo Excel instalado no computador.
+
+Grátis e de código aberto. Sem conta do CellDusk, assinatura, anúncios ou rastreamento de uso. A extensão funciona localmente, sem ler os valores das células nem enviar a pasta de trabalho. Ao remover a extensão, você pode preencher um formulário opcional de comentários.
+
+O CellDusk é um projeto independente sem vínculo com a Microsoft.

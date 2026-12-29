@@ -21,3 +21,9 @@ Each suite writes results to `output/browser` unless `CELLDUSK_OUTPUT` selects a
 The example workbook is a tiny, fictional schedule. It contains no personal records, macros, web queries or external references. The totals are 100 hours planned, 71 logged and 29 left. It can be regenerated with Python and XlsxWriter by running `python scripts/workbook.py`. The HTML preview and workbook are separate from the Chrome ZIP.
 
 The browser test fixtures use intercepted Office-style URLs and a small canvas. They exercise the extension without requesting a private file. The signed-out network checks visit the actual Microsoft viewer and compare the rendered area inside a real Excel frame. Only browser test code examines screenshots or the test canvas.
+
+## Listing media
+
+`npm run media` opens our own public sample in Microsoft’s viewer. The captured workbook and popup are two separate browser surfaces. The script places a higher-resolution capture of the real popup over the real workbook in each matching mode. The fifth image shows the workbook by itself. After capturing the sheets once, run `npm run media -- --offline` to reuse them. The text-free promotional tiles use original generated artwork from `assets/celldusk-marquee.png`.
+
+`npm run check:listing` checks the nine descriptions, localized captures, shared workbook-only image, promo tiles, icon, privacy fields and review guide. The store listing, tests, release artwork and example files are outside the Chrome package.

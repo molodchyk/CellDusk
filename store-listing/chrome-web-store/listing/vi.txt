@@ -1,0 +1,23 @@
+Chuyển trang tính Excel sang chế độ tối. Khi cần kiểm tra màu gốc của một ô, bạn chỉ việc nhấn giữ nút hình con mắt.
+
+CellDusk thêm chế độ tối cho Excel trên web. Chỉ giao diện sổ làm việc trong trình duyệt của bạn thay đổi. Tệp, màu khi in và giao diện của những người khác vẫn như cũ.
+
+Chọn phần cần làm tối
+
+• Tối thay đổi cả trang tính và dải băng, kể cả cách hiển thị màu tô, biểu đồ và hình ảnh.
+• Chỉ dải băng làm tối thanh công cụ và giữ nguyên màu của trang tính. Chế độ này hữu ích khi bạn dùng màu để đánh dấu thời hạn hoặc mức độ ưu tiên.
+• Bản gốc tắt bộ lọc.
+
+Bạn muốn kiểm tra trạng thái nào được tô đỏ? Nhấn giữ nút hình con mắt bằng chuột, phím cách hoặc phím Enter. Chỉ thẻ hiện tại trở về màu gốc. Thả nút để quay lại chủ đề đã chọn.
+
+Chọn Than chì, Xanh đậm, Xanh thông hoặc Đen. Khi bạn bật “Theo hệ thống”, màu gốc sẽ trở lại lúc hệ thống chuyển sang chế độ sáng. Bạn cũng có thể đặt phím tắt trong Chrome để chuyển chế độ.
+
+Cách bắt đầu
+
+Mở hoặc tải lại sổ làm việc trong Excel Online, rồi nhấp vào biểu tượng CellDusk. Trình đơn hiển thị một trang tính mẫu với dữ liệu giả định. Cài đặt được áp dụng cho các sổ làm việc được hỗ trợ và tự động lưu trong hồ sơ Chrome này.
+
+Một số trang tính nhúng không có dải băng. Chế độ tương phản cao của hệ thống được ưu tiên. CellDusk chạy trong Chrome trên máy tính và không thay đổi ứng dụng Excel đã cài đặt.
+
+Miễn phí và mã nguồn mở. Không cần tài khoản CellDusk, không mất phí thuê bao, không quảng cáo hay theo dõi việc sử dụng. Tiện ích hoạt động ngay trên máy, không đọc giá trị trong ô hay tải sổ làm việc lên máy chủ. Khi gỡ tiện ích, bạn có thể để lại phản hồi qua một biểu mẫu tùy chọn.
+
+CellDusk là dự án độc lập, không liên kết với Microsoft.

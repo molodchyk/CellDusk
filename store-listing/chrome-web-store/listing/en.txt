@@ -1,0 +1,23 @@
+Turn a bright Excel worksheet dark, then hold one button to check a cell in its original color.
+
+CellDusk adds dark mode to Excel on the web. It changes how the workbook looks in your browser. The file, print colors and everyone else’s view stay the same.
+
+Choose how much to darken
+
+• Dark changes the sheet and ribbon together. It also changes how fills, charts and pictures appear.
+• Ribbon only darkens the toolbar while keeping the original worksheet colors. Use it when color coding matters.
+• Original turns off the filter.
+
+Need to confirm which status is red? Hold the eye button with your mouse, Space or Enter. Only the current tab returns to its original colors. Release to bring your theme back.
+
+Choose Graphite, Navy, Pine or Black. Follow system switches back to original colors when your system uses light mode. You can also assign keyboard shortcuts in Chrome to switch or cycle views.
+
+Getting started
+
+Open or reload a workbook in Excel Online, then click CellDusk. The popup shows a small fictional sample. Settings apply to supported workbooks and are saved automatically in this Chrome profile.
+
+Some embedded views have no ribbon. The extension respects system forced colors. It is designed for Excel on the web in desktop Chrome. It does not change the desktop Excel application.
+
+Free and open source. No CellDusk account, paid tier, ads or usage tracking. The extension works locally without reading cell values or uploading your workbook. An optional feedback page opens after removal.
+
+CellDusk is an independent project and is not affiliated with Microsoft.

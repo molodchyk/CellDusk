@@ -1,0 +1,23 @@
+Pon en modo oscuro una hoja de Excel y mantén pulsado un botón para comprobar el color original de una celda.
+
+CellDusk añade el modo oscuro a Excel para la Web. Solo cambia la apariencia del libro en tu navegador. El archivo, los colores de impresión y la vista de otras personas se mantienen intactos.
+
+Elige qué quieres oscurecer
+
+• Oscuro cambia la hoja y la cinta de opciones. También afecta al aspecto de los rellenos, los gráficos y las imágenes.
+• Solo cinta oscurece la barra de herramientas y conserva los colores de la hoja. Úsalo si los colores indican plazos, prioridades o avisos.
+• Original desactiva el filtro.
+
+¿Necesitas comprobar qué estado está en rojo? Mantén pulsado el botón del ojo con el ratón, la barra espaciadora o Intro. Solo la pestaña actual vuelve a sus colores originales. Al soltar, recuperas el tema elegido.
+
+Elige entre Grafito, Azul marino, Pino y Negro. Con «Seguir al sistema», la hoja vuelve a sus colores originales cuando el sistema usa el modo claro. También puedes asignar atajos de teclado en Chrome para cambiar de vista.
+
+Primeros pasos
+
+Abre o vuelve a cargar un libro en Excel Online y haz clic en CellDusk. La ventana muestra una pequeña hoja con datos ficticios. Tus ajustes se aplican a los libros compatibles y se guardan automáticamente en este perfil de Chrome.
+
+Algunas vistas insertadas no tienen cinta. El modo de contraste alto del sistema tiene prioridad. CellDusk funciona en Chrome para ordenadores y no modifica la aplicación de escritorio de Excel.
+
+Gratis y de código abierto. Sin cuenta de CellDusk, suscripciones, anuncios ni seguimiento del uso. La extensión funciona de forma local sin leer valores de celdas ni subir el libro. Al quitarla, se abre un formulario de comentarios opcional.
+
+CellDusk es un proyecto independiente sin afiliación con Microsoft.

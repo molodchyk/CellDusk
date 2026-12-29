@@ -1,0 +1,23 @@
+Schalte ein helles Excel-Blatt dunkel und prüfe eine Zellfarbe bei Bedarf im Original. Halte dafür einfach die Taste mit dem Auge gedrückt.
+
+CellDusk bringt einen Dunkelmodus in Excel im Web. Nur die Darstellung in deinem Browser ändert sich. Die Datei, die Druckfarben und die Ansicht anderer Personen bleiben gleich.
+
+Drei Ansichten für unterschiedliche Aufgaben
+
+• Dunkel färbt Blatt und Menüband um. Auch Füllfarben, Diagramme und Bilder sehen dadurch anders aus.
+• Nur Menüband verdunkelt die Symbolleiste. Die Farben im Tabellenblatt bleiben erhalten. Praktisch, wenn Farben für Termine oder Prioritäten stehen.
+• Original schaltet den Filter aus.
+
+Du willst kurz sehen, welche Markierung rot ist? Halte die Taste mit dem Auge per Maus, Leertaste oder Eingabetaste gedrückt. Nur der aktuelle Tab zeigt die Originalfarben. Beim Loslassen ist dein Design wieder da.
+
+Wähle Graphit, Nachtblau, Kiefer oder Schwarz. Mit „Systemdesign folgen“ siehst du die Originalfarben, wenn dein System im hellen Modus ist. In Chrome kannst du Tastenkürzel zum Wechseln der Ansicht festlegen.
+
+Erste Schritte
+
+Öffne eine Arbeitsmappe in Excel Online oder lade sie nach der Installation neu. Klicke dann auf CellDusk. Das kleine Beispiel im Menü enthält erfundene Daten. Deine Auswahl gilt für unterstützte Arbeitsmappen und wird automatisch in diesem Chrome-Profil gespeichert.
+
+Manche eingebetteten Ansichten haben kein Menüband. Der Kontrastmodus des Systems hat Vorrang. CellDusk läuft in Chrome auf dem Computer und ändert die Excel-Desktopanwendung nicht.
+
+Kostenlos und quelloffen. Kein CellDusk-Konto, keine Bezahlschranke, keine Werbung und kein Tracking. Die Erweiterung arbeitet lokal, ohne Zellwerte auszulesen oder Arbeitsmappen hochzuladen. Beim Entfernen öffnet sich ein freiwilliges Feedbackformular.
+
+CellDusk ist ein unabhängiges Projekt ohne Verbindung zu Microsoft.
