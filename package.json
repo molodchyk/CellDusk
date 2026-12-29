@@ -18,6 +18,7 @@
     "test:accessibility": "node test/accessibility.mjs",
     "icons": "node scripts/icons.mjs",
     "test:live": "node test/live.mjs",
+    "test:selection": "node test/selection.mjs",
     "test:locales": "node test/locales.mjs",
     "test:reopen": "node test/reopen.mjs",
     "test:feedback": "node test/feedback.mjs",

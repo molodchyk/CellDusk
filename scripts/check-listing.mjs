@@ -45,8 +45,10 @@ assert.equal(shared.size,1,'workbook-only view should be the same in every local
 assert.equal(distinct.size,4*localeNames.length,'check for an untranslated or repeated popup')
 assert.equal(Object.keys(localeData).length,new Set(Object.values(localeData).map(l=>l.sha256)).size)
 const fields=(await readFile('docs/chrome-web-store-privacy-form.md','utf8')).trim()
-const reviewer=(await readFile('docs/reviewer.txt','utf8')).trim()
-assert(reviewer.length<=1000&&reviewer.includes('https://view.officeapps.live.com/'))
+const reviewer=(await readFile('docs/reviewer.txt','utf8')).replaceAll('\r\n','\n').trim()
+assert(reviewer.length<=500,'Chrome limits Additional instructions to 500 characters')
+const expected='https://raw.githubusercontent.com/molodchyk/CellDusk/main/example/Projects.xlsx'
+assert(reviewer.includes('https://view.officeapps.live.com/op/view.aspx?src='+encodeURIComponent(expected)))
 assert(fields.includes('remote_code:\nno')&&fields.includes('https://github.com/molodchyk/CellDusk/blob/main/PRIVACY.md'))
 await mkdir('build/checks',{recursive:true})
 await writeFile('build/checks/listing.json',JSON.stringify({localeData,files},null,2)+'\n')

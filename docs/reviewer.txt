@@ -1,5 +1,5 @@
-No credentials required. Open this public sample after installing the extension.
+No login required. Open this sample.
 
 https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmolodchyk%2FCellDusk%2Fmain%2Fexample%2FProjects.xlsx
 
-Wait for the Projects sheet. Open CellDusk, choose Dark, then Navy. Hold the eye button to compare original colors and release to restore. Choose Ribbon only to keep the sheet colors and darken the toolbar. Original restores the whole view. Return to Dark and reopen the popup to verify the saved choice.
+On the Projects sheet open CellDusk. Choose Dark, then Navy. Hold the eye button to compare original colors and release to restore. Choose Ribbon only to keep the sheet colors and darken the toolbar. Original restores the whole view. Return to Dark and reopen the popup to verify the saved choice.
