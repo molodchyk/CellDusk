@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Modo escuro para Excel Online"
+  },
+  "description": {
+    "message": "Escureça a planilha e a faixa de opções do Excel na Web. Confira as cores originais quando quiser. Quatro temas grátis."
+  },
+  "toggleCommand": {
+    "message": "Alternar entre as cores originais e a última visualização escura"
+  },
+  "cycleCommand": {
+    "message": "Alternar entre Escuro, Só a faixa e Original"
+  },
+  "help": {
+    "message": "Ajuda"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "appearance": {
+    "message": "Aparência"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "ribbon": {
+    "message": "Só a faixa"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "sample": {
+    "message": "Planilha de exemplo"
+  },
+  "project": {
+    "message": "Projeto"
+  },
+  "hours": {
+    "message": "Horas"
+  },
+  "status": {
+    "message": "Status"
+  },
+  "design": {
+    "message": "Design"
+  },
+  "onTrack": {
+    "message": "No prazo"
+  },
+  "review": {
+    "message": "Revisão"
+  },
+  "due": {
+    "message": "Pendente"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "graphite": {
+    "message": "Grafite"
+  },
+  "navy": {
+    "message": "Azul-marinho"
+  },
+  "pine": {
+    "message": "Pinho"
+  },
+  "black": {
+    "message": "Preto"
+  },
+  "follow": {
+    "message": "Seguir o sistema"
+  },
+  "hold": {
+    "message": "Segure para ver o original"
+  },
+  "retry": {
+    "message": "Tentar de novo"
+  },
+  "reset": {
+    "message": "Redefinir"
+  },
+  "forced": {
+    "message": "O alto contraste está ativo. A pasta de trabalho mantém a aparência original."
+  },
+  "followingLight": {
+    "message": "O sistema está no modo claro. A visualização escura voltará com o modo escuro do sistema."
+  },
+  "openExcel": {
+    "message": "Abra ou recarregue uma pasta de trabalho do Excel para ver o efeito."
+  },
+  "loadFailed": {
+    "message": "Falha ao carregar"
+  },
+  "saveFailed": {
+    "message": "Alterações não salvas"
+  },
+  "loading": {
+    "message": "Carregando…"
+  },
+  "saving": {
+    "message": "Salvando…"
+  },
+  "saved": {
+    "message": "Salvo localmente"
+  },
+  "helpTitle": {
+    "message": "Como usar o CellDusk"
+  },
+  "how": {
+    "message": "Abra uma pasta de trabalho no Excel na Web. O modo escuro muda toda a visualização, incluindo preenchimentos e gráficos. Segure o botão do olho para conferir as cores originais nesta guia."
+  },
+  "precision": {
+    "message": "Escureça a faixa de opções sem alterar as cores da planilha. Algumas exibições incorporadas não têm faixa de opções."
+  },
+  "auto": {
+    "message": "Use a visualização escolhida no modo escuro do sistema. No modo claro, as cores originais voltam."
+  },
+  "keys": {
+    "message": "Atalhos do teclado"
+  },
+  "howKeys": {
+    "message": "No Chrome, abra Extensões › Atalhos do teclado para definir teclas para alternar entre as visualizações ou percorrê-las em ordem."
+  },
+  "local": {
+    "message": "As preferências ficam neste perfil do Chrome. O arquivo, a visualização de outras pessoas e as cores de impressão continuam iguais."
+  },
+  "guide": {
+    "message": "Guia"
+  },
+  "privacy": {
+    "message": "Privacidade"
+  },
+  "support": {
+    "message": "Relatar problema"
+  }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src 'self' about:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>CellDusk · Interactive preview</title>
+  <link rel="icon" href="MARK_DATA">
+  <style>FONT_STYLES
+  *{box-sizing:border-box}
+  :root{font:500 15px/1.45 Inter,"Segoe UI",sans-serif;background:#080d13;color:#eef2f6}
+  body{margin:0}
+  main{width:min(1450px,100%);margin:auto;padding:0 clamp(16px,4.4vw,70px) 28px}
+  header{display:flex;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid #2a3642}
+  header img{width:34px;height:34px}strong{font-size:21px;letter-spacing:-.7px;font-weight:730}
+  header span{margin-left:auto;color:#b1bfcb;font-size:14px}
+  .stage{display:grid;grid-template-columns:minmax(0,1fr) 382px;gap:clamp(20px,4vw,68px);align-items:center;margin-top:clamp(28px,6vh,74px)}
+  h1{font-size:clamp(29px,3vw,49px);line-height:1.1;margin:0 0 15px;letter-spacing:-.047em;text-wrap:balance}
+  h1 em{font-style:normal;color:#ffbb7a}
+  p{font-size:16px;color:#bfccd7;max-width:62ch;line-height:1.52;margin:0 0 27px;text-wrap:pretty}
+  .canvas{border:1px solid #506070;border-radius:12px;overflow:hidden}
+  #book{color:#131e2a;background:#fff;font-size:14px;min-width:0}
+  #book[data-view=dark],#book[data-view=ribbon] .ribbon{filter:url(#tones)}
+  .ribbon{display:flex;align-items:center;gap:11px;background:#f2f5f8;border-bottom:1px solid #ccd4dc;padding:11px 16px}
+  .ribbon svg{width:23px;height:23px;flex-shrink:0;color:#006748}
+  .ribbon b{letter-spacing:-.25px}
+  .ribbon span{margin-left:auto;font-size:12px;color:#3e5267}
+  .formula{display:flex;gap:16px;align-items:center;padding:6px 12px;border-bottom:1px solid #c6cfd5;font-size:13px;font-variant-numeric:tabular-nums}
+  .small-label{display:none}
+  @media(max-width:525px){.small-label{display:inline}.wide-label{display:none}}
+  .formula i{font-family:Georgia,serif;font-size:16px;color:#405366;border-inline:1px solid #ccd4dc;padding:0 14px}
+  table{width:100%;border-spacing:0;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
+  col:first-child{width:7%}col:nth-child(2){width:25%}col:nth-child(3){width:17%}col:nth-child(4),col:nth-child(5){width:14%}col:last-child{width:23%}
+  th,td{font-weight:500;line-height:1.25;padding:8px 11px;text-align:left;border-right:1px solid #c9cfd6;border-bottom:1px solid #c9cfd6}
+  th{background:#e8edf2;text-align:center;padding:6px 0;font-size:12px;color:#4b5a68}
+  th:last-child,td:last-child{border-right:none}
+  td:nth-child(4),td:nth-child(5){text-align:right}
+  tbody tr:first-child td{background:#dbedea;font-weight:690}
+  tr:last-child>*{border-bottom:none}
+  #active{position:relative;outline:2px solid #0b7650;outline-offset:-1px}
+  #active:after{content:'';position:absolute;bottom:-4px;right:-4px;background:#0b7650;width:8px;height:8px}
+  td[class]{font-weight:630}
+  .good{background:#d6f4de;color:#00592b}.done{background:#d7e8fc;color:#183d79}.soon{background:#ffe5b5;color:#773d00}.late{background:#ffd5d9;color:#870a1a}
+  .bottom{display:flex;gap:20px;align-items:center;font-size:12px;padding:0 15px;background:#f1f3f5;border-top:1px solid #c8d1d9}
+  .bottom b{padding:9px 5px 8px;border-bottom:3px solid #0b7650;color:#075b42}
+  .bottom span{margin-left:auto}
+  aside{width:100%;max-width:382px;background:#11161d;border-radius:14px;border:1px solid #3c4855;overflow:hidden;align-self:center;justify-self:center}
+  iframe{width:100%;height:585px;display:block;border:none}
+  .note{font-size:13px;line-height:1.5;color:#9daeba;margin-top:22px;max-width:none}
+  @media(max-width:1120px){#book{font-size:13px}td{padding:9px 7px}.stage{gap:20px}main{padding-inline:22px}}
+  @media(max-width:990px){.stage{grid-template-columns:minmax(0,1fr) 342px}#book{font-size:12px}td{padding-inline:6px}}
+  @media(max-width:860px){.stage{grid-template-columns:1fr;margin-top:24px}main{max-width:710px}aside{width:min(382px,100%)}.note{text-align:center}.ribbon span{display:none}header{padding:15px 0}}
+  @media(max-width:525px){main{padding-inline:8px}header{gap:7px}header span{font-size:11px}h1{font-size:28px}p{font-size:14px;margin-bottom:16px}td{padding:6px 4px}td:nth-child(3),tr:not(.x) th:nth-child(3),col:nth-child(3){display:none}tbody tr:nth-child(n+6){display:none}#book{font-size:11px}.stage{gap:14px}header img{width:28px;height:28px}}
+  @media(forced-colors:active),print{#book,.ribbon{filter:none!important}}
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><filter id="tones" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" id="matrix"></feColorMatrix>
+    </filter></defs>
+  </svg>
+  <main>
+    <header><img src="MARK_DATA" alt=""><strong>CellDusk</strong><span>Offline preview</span></header>
+    <div class="stage">
+      <section>
+        <h1>A darker sheet. <em>Colors on demand.</em></h1>
+        <p>Pick a theme, then hold the eye button to compare the original. Choose Ribbon only to keep the sheet’s exact colors in view.</p>
+        <div class="canvas">
+          <div id="book">
+            <div class="ribbon">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M10 9v12"/></svg>
+              <b>Studio schedule</b><span>June 3–7</span>
+            </div>
+            <div class="formula"><span class="wide-label">C2</span><span class="small-label">B2</span><i>ƒx</i>12</div>
+            <table aria-label="Read-only sample project hours">
+              <colgroup><col><col><col><col><col><col></colgroup>
+              <thead><tr><th></th><th>A</th><th>B</th><th><span class="wide-label">C</span><span class="small-label">B</span></th><th><span class="wide-label">D</span><span class="small-label">C</span></th><th><span class="wide-label">E</span><span class="small-label">D</span></th></tr></thead>
+              <tbody>
+                <tr><th>1</th><td>Project</td><td>Team</td><td>Planned</td><td>Logged</td><td>Status</td></tr>
+                <tr><th>2</th><td>Atlas</td><td>Design</td><td id="active">12</td><td>9</td><td class="good">On track</td></tr>
+                <tr><th>3</th><td>Cedar</td><td>Editorial</td><td>8</td><td>8</td><td class="done">Done</td></tr>
+                <tr><th>4</th><td>Orbit</td><td>Research</td><td>16</td><td>9</td><td class="soon">Due soon</td></tr>
+                <tr><th>5</th><td>Harbor</td><td>Design</td><td>14</td><td>8</td><td class="good">On track</td></tr>
+                <tr><th>6</th><td>Summit</td><td>Research</td><td>6</td><td>6</td><td class="done">Done</td></tr>
+                <tr><th>7</th><td>Maple</td><td>Editorial</td><td>12</td><td>5</td><td class="late">At risk</td></tr>
+                <tr><th>8</th><td>Forest</td><td>Design</td><td>10</td><td>7</td><td class="good">On track</td></tr>
+                <tr><th>9</th><td>Beacon</td><td>Editorial</td><td>8</td><td>5</td><td class="soon">Due soon</td></tr>
+                <tr><th>10</th><td>Nova</td><td>Research</td><td>14</td><td>14</td><td class="done">Done</td></tr>
+              </tbody>
+            </table>
+            <div class="bottom"><b>Projects</b><span>Read-only sample</span></div>
+          </div>
+        </div>
+      </section>
+      <aside><iframe id="panel" title="CellDusk controls"></iframe></aside>
+    </div>
+    <p class="note">This example uses fictional data. Preview choices stay in this browser, separate from the extension. No Excel account is needed.</p>
+  </main>
+  <script>PREVIEW_SCRIPT</script>
+</body>
+</html>

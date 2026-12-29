@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Mode sombre pour Excel en ligne"
+  },
+  "description": {
+    "message": "Assombrissez la feuille et le ruban dans Excel pour le web. Vérifiez les couleurs d’origine à tout moment. Quatre thèmes gratuits."
+  },
+  "toggleCommand": {
+    "message": "Alterner entre les couleurs d’origine et la dernière vue sombre"
+  },
+  "cycleCommand": {
+    "message": "Parcourir les modes Sombre, Ruban seul et Original"
+  },
+  "help": {
+    "message": "Aide"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "appearance": {
+    "message": "Apparence"
+  },
+  "dark": {
+    "message": "Sombre"
+  },
+  "ribbon": {
+    "message": "Ruban seul"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "sample": {
+    "message": "Exemple de feuille"
+  },
+  "project": {
+    "message": "Projet"
+  },
+  "hours": {
+    "message": "Heures"
+  },
+  "status": {
+    "message": "État"
+  },
+  "design": {
+    "message": "Design"
+  },
+  "onTrack": {
+    "message": "En cours"
+  },
+  "review": {
+    "message": "Révision"
+  },
+  "due": {
+    "message": "À faire"
+  },
+  "theme": {
+    "message": "Thème"
+  },
+  "graphite": {
+    "message": "Graphite"
+  },
+  "navy": {
+    "message": "Bleu marine"
+  },
+  "pine": {
+    "message": "Pin"
+  },
+  "black": {
+    "message": "Noir"
+  },
+  "follow": {
+    "message": "Suivre le système"
+  },
+  "hold": {
+    "message": "Maintenir pour voir l’original"
+  },
+  "retry": {
+    "message": "Réessayer"
+  },
+  "reset": {
+    "message": "Réinitialiser"
+  },
+  "forced": {
+    "message": "Le contraste élevé est activé. Le classeur conserve son aspect d’origine."
+  },
+  "followingLight": {
+    "message": "Le système est en mode clair. La vue sombre reviendra avec le mode sombre du système."
+  },
+  "openExcel": {
+    "message": "Ouvrez ou rechargez un classeur Excel pour voir le résultat."
+  },
+  "loadFailed": {
+    "message": "Échec du chargement"
+  },
+  "saveFailed": {
+    "message": "Non enregistré"
+  },
+  "loading": {
+    "message": "Chargement…"
+  },
+  "saving": {
+    "message": "Enregistrement…"
+  },
+  "saved": {
+    "message": "Enregistré localement"
+  },
+  "helpTitle": {
+    "message": "Utiliser CellDusk"
+  },
+  "how": {
+    "message": "Ouvrez un classeur dans Excel pour le web. Le mode sombre modifie aussi les couleurs de remplissage et les graphiques. Maintenez le bouton en forme d’œil pour voir les couleurs d’origine dans cet onglet."
+  },
+  "precision": {
+    "message": "Assombrissez le ruban en conservant les couleurs de la feuille. Certaines vues intégrées n’ont pas de ruban."
+  },
+  "auto": {
+    "message": "La vue choisie s’applique quand le système est en mode sombre. En mode clair, les couleurs d’origine reviennent."
+  },
+  "keys": {
+    "message": "Raccourcis clavier"
+  },
+  "howKeys": {
+    "message": "Dans Chrome, ouvrez Extensions › Raccourcis clavier pour attribuer des touches permettant de changer de vue ou de parcourir les trois modes."
+  },
+  "local": {
+    "message": "Les préférences restent dans ce profil Chrome. Le fichier, l’affichage des autres utilisateurs et les couleurs à l’impression restent inchangés."
+  },
+  "guide": {
+    "message": "Guide"
+  },
+  "privacy": {
+    "message": "Confidentialité"
+  },
+  "support": {
+    "message": "Signaler un problème"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Excel 在线版深色模式"
+  },
+  "description": {
+    "message": "让网页版 Excel 的工作表和功能区变暗。长按即可查看单元格原色，随时对照。免费提供四种主题。"
+  },
+  "toggleCommand": {
+    "message": "在原色和上次的深色视图之间切换"
+  },
+  "cycleCommand": {
+    "message": "在深色、仅功能区和原色之间依次切换"
+  },
+  "help": {
+    "message": "帮助"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "ribbon": {
+    "message": "仅功能区"
+  },
+  "original": {
+    "message": "原色"
+  },
+  "sample": {
+    "message": "示例工作表"
+  },
+  "project": {
+    "message": "项目"
+  },
+  "hours": {
+    "message": "工时"
+  },
+  "status": {
+    "message": "状态"
+  },
+  "design": {
+    "message": "设计"
+  },
+  "onTrack": {
+    "message": "进展正常"
+  },
+  "review": {
+    "message": "审核"
+  },
+  "due": {
+    "message": "到期"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "graphite": {
+    "message": "石墨灰"
+  },
+  "navy": {
+    "message": "藏青蓝"
+  },
+  "pine": {
+    "message": "松针绿"
+  },
+  "black": {
+    "message": "纯黑"
+  },
+  "follow": {
+    "message": "跟随系统"
+  },
+  "hold": {
+    "message": "长按查看原色"
+  },
+  "retry": {
+    "message": "重试"
+  },
+  "reset": {
+    "message": "重置"
+  },
+  "forced": {
+    "message": "已开启高对比度。工作簿将保持原有外观。"
+  },
+  "followingLight": {
+    "message": "系统当前处于浅色模式。切换到深色模式后，将恢复你选择的视图。"
+  },
+  "openExcel": {
+    "message": "打开或重新加载 Excel 工作簿即可查看效果。"
+  },
+  "loadFailed": {
+    "message": "无法加载设置"
+  },
+  "saveFailed": {
+    "message": "更改未保存"
+  },
+  "loading": {
+    "message": "正在加载…"
+  },
+  "saving": {
+    "message": "正在保存…"
+  },
+  "saved": {
+    "message": "已保存到本地"
+  },
+  "helpTitle": {
+    "message": "如何使用 CellDusk"
+  },
+  "how": {
+    "message": "在网页版 Excel 中打开工作簿。深色模式会改变整个视图，包括填充色和图表。长按眼睛按钮即可在当前标签页查看原色。"
+  },
+  "precision": {
+    "message": "仅将功能区变暗，工作表颜色保持不变。有些嵌入式视图没有功能区。"
+  },
+  "auto": {
+    "message": "当系统使用深色模式时，采用所选视图。切换到浅色模式后，恢复原色。"
+  },
+  "keys": {
+    "message": "键盘快捷键"
+  },
+  "howKeys": {
+    "message": "在 Chrome 的“扩展程序 › 键盘快捷键”中，可以设置在两种视图间切换或依次切换三种视图的快捷键。"
+  },
+  "local": {
+    "message": "设置保存在当前 Chrome 个人资料中，不影响文件、其他用户的视图或打印颜色。"
+  },
+  "guide": {
+    "message": "使用指南"
+  },
+  "privacy": {
+    "message": "隐私政策"
+  },
+  "support": {
+    "message": "报告问题"
+  }
+}

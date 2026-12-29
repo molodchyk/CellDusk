@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Modo oscuro para Excel Online"
+  },
+  "description": {
+    "message": "Oscurece la hoja y la cinta de Excel en la web. Consulta los colores originales cuando quieras. Cuatro temas gratis."
+  },
+  "toggleCommand": {
+    "message": "Alternar entre los colores originales y la última vista oscura"
+  },
+  "cycleCommand": {
+    "message": "Cambiar entre Oscuro, Solo cinta y Original"
+  },
+  "help": {
+    "message": "Ayuda"
+  },
+  "back": {
+    "message": "Volver"
+  },
+  "appearance": {
+    "message": "Aspecto"
+  },
+  "dark": {
+    "message": "Oscuro"
+  },
+  "ribbon": {
+    "message": "Solo cinta"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "sample": {
+    "message": "Hoja de ejemplo"
+  },
+  "project": {
+    "message": "Proyecto"
+  },
+  "hours": {
+    "message": "Horas"
+  },
+  "status": {
+    "message": "Estado"
+  },
+  "design": {
+    "message": "Diseño"
+  },
+  "onTrack": {
+    "message": "En plazo"
+  },
+  "review": {
+    "message": "Revisión"
+  },
+  "due": {
+    "message": "Vence"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "graphite": {
+    "message": "Grafito"
+  },
+  "navy": {
+    "message": "Azul marino"
+  },
+  "pine": {
+    "message": "Pino"
+  },
+  "black": {
+    "message": "Negro"
+  },
+  "follow": {
+    "message": "Seguir al sistema"
+  },
+  "hold": {
+    "message": "Mantén pulsado para ver el original"
+  },
+  "retry": {
+    "message": "Reintentar"
+  },
+  "reset": {
+    "message": "Restablecer"
+  },
+  "forced": {
+    "message": "El contraste alto está activo. El libro conserva su aspecto original."
+  },
+  "followingLight": {
+    "message": "Tu sistema usa el modo claro. Los colores oscuros volverán con el modo oscuro."
+  },
+  "openExcel": {
+    "message": "Abre o vuelve a cargar un libro de Excel para ver el efecto."
+  },
+  "loadFailed": {
+    "message": "Error al cargar"
+  },
+  "saveFailed": {
+    "message": "Cambios sin guardar"
+  },
+  "loading": {
+    "message": "Cargando…"
+  },
+  "saving": {
+    "message": "Guardando…"
+  },
+  "saved": {
+    "message": "Guardado localmente"
+  },
+  "helpTitle": {
+    "message": "Cómo usar CellDusk"
+  },
+  "how": {
+    "message": "Abre un libro en Excel para la Web. El modo oscuro cambia toda la vista, incluidos los rellenos y gráficos. Mantén pulsado el botón del ojo para ver esta pestaña con sus colores originales."
+  },
+  "precision": {
+    "message": "Oscurece la cinta de opciones y conserva los colores de la hoja. Algunas vistas insertadas no tienen cinta."
+  },
+  "auto": {
+    "message": "Usa la vista elegida cuando el sistema esté en modo oscuro y los colores originales en modo claro."
+  },
+  "keys": {
+    "message": "Atajos de teclado"
+  },
+  "howKeys": {
+    "message": "En Chrome, ve a Extensiones › Combinaciones de teclas para asignar teclas que te permitan alternar vistas o recorrerlas en orden."
+  },
+  "local": {
+    "message": "Los ajustes se guardan en este perfil de Chrome. El archivo, la vista de otras personas y los colores de impresión no cambian."
+  },
+  "guide": {
+    "message": "Guía"
+  },
+  "privacy": {
+    "message": "Privacidad"
+  },
+  "support": {
+    "message": "Informar de un problema"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Excel Online のダークモード"
+  },
+  "description": {
+    "message": "Web 版 Excel のシートとリボンを暗くします。長押しでセルの元の色を確認できます。4 種類のテーマを無料で利用できます。"
+  },
+  "toggleCommand": {
+    "message": "元の色と前回のダーク表示を切り替える"
+  },
+  "cycleCommand": {
+    "message": "ダーク、リボンのみ、元の色を順に切り替える"
+  },
+  "help": {
+    "message": "ヘルプ"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "appearance": {
+    "message": "表示"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "ribbon": {
+    "message": "リボンのみ"
+  },
+  "original": {
+    "message": "元の色"
+  },
+  "sample": {
+    "message": "サンプルシート"
+  },
+  "project": {
+    "message": "案件"
+  },
+  "hours": {
+    "message": "時間"
+  },
+  "status": {
+    "message": "状況"
+  },
+  "design": {
+    "message": "デザイン"
+  },
+  "onTrack": {
+    "message": "順調"
+  },
+  "review": {
+    "message": "レビュー"
+  },
+  "due": {
+    "message": "期限"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "graphite": {
+    "message": "グラファイト"
+  },
+  "navy": {
+    "message": "ネイビー"
+  },
+  "pine": {
+    "message": "パイン"
+  },
+  "black": {
+    "message": "ブラック"
+  },
+  "follow": {
+    "message": "システム設定に合わせる"
+  },
+  "hold": {
+    "message": "長押しで元の色を表示"
+  },
+  "retry": {
+    "message": "再試行"
+  },
+  "reset": {
+    "message": "リセット"
+  },
+  "forced": {
+    "message": "ハイコントラストが有効です。ブックは元の色で表示されます。"
+  },
+  "followingLight": {
+    "message": "システムがライトモードです。ダークモードに戻ると選択した表示に切り替わります。"
+  },
+  "openExcel": {
+    "message": "Excel ブックを開くか再読み込みすると反映されます。"
+  },
+  "loadFailed": {
+    "message": "読み込めませんでした"
+  },
+  "saveFailed": {
+    "message": "変更は未保存です"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "saving": {
+    "message": "保存中…"
+  },
+  "saved": {
+    "message": "この端末に保存済み"
+  },
+  "helpTitle": {
+    "message": "CellDusk の使い方"
+  },
+  "how": {
+    "message": "Web 版 Excel でブックを開きます。ダーク表示では塗りつぶしやグラフの色も変わります。目のボタンを長押しすると、このタブだけ元の色で確認できます。"
+  },
+  "precision": {
+    "message": "シートの色はそのままで、リボンだけを暗くします。埋め込み表示によってはリボンがありません。"
+  },
+  "auto": {
+    "message": "システムがダークモードのときは選択した表示を使い、ライトモードのときは元の色に戻します。"
+  },
+  "keys": {
+    "message": "キーボード ショートカット"
+  },
+  "howKeys": {
+    "message": "Chrome の「拡張機能 › キーボード ショートカット」で、表示の切り替えや 3 つの表示を順に切り替えるキーを設定できます。"
+  },
+  "local": {
+    "message": "設定はこの Chrome プロファイルに保存されます。ファイルや他の人の画面、印刷時の色には影響しません。"
+  },
+  "guide": {
+    "message": "ガイド"
+  },
+  "privacy": {
+    "message": "プライバシー"
+  },
+  "support": {
+    "message": "問題を報告"
+  }
+}

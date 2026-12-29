@@ -1,0 +1,31 @@
+name: Report a display problem
+description: Help reproduce a problem without sharing a private workbook.
+title: "[Display] "
+body:
+  - type: markdown
+    attributes:
+      value: Please omit personal information, workbook links, screenshots with real data, company names and login details.
+  - type: dropdown
+    id: view
+    attributes:
+      label: Where did you see it?
+      options:
+        - Excel web editor
+        - Read-only viewer
+        - Embedded workbook
+        - Extension popup
+        - Offline preview
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Chrome and CellDusk versions
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps and result
+      description: Which theme and mode were active? Does Original or Ribbon only restore the expected colors? Can you reproduce the issue with the example workbook?
+    validations:
+      required: true

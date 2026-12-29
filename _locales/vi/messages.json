@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Chế độ tối cho Excel Online"
+  },
+  "description": {
+    "message": "Làm tối trang tính và dải băng trong Excel trên web. Nhấn giữ để xem màu gốc của ô bất cứ lúc nào. Bốn chủ đề miễn phí."
+  },
+  "toggleCommand": {
+    "message": "Chuyển giữa màu gốc và chế độ tối đã dùng gần nhất"
+  },
+  "cycleCommand": {
+    "message": "Chuyển lần lượt giữa Tối, Chỉ dải băng và Bản gốc"
+  },
+  "help": {
+    "message": "Trợ giúp"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "appearance": {
+    "message": "Giao diện"
+  },
+  "dark": {
+    "message": "Tối"
+  },
+  "ribbon": {
+    "message": "Chỉ dải băng"
+  },
+  "original": {
+    "message": "Bản gốc"
+  },
+  "sample": {
+    "message": "Trang tính mẫu"
+  },
+  "project": {
+    "message": "Dự án"
+  },
+  "hours": {
+    "message": "Số giờ"
+  },
+  "status": {
+    "message": "Trạng thái"
+  },
+  "design": {
+    "message": "Thiết kế"
+  },
+  "onTrack": {
+    "message": "Đúng hạn"
+  },
+  "review": {
+    "message": "Rà soát"
+  },
+  "due": {
+    "message": "Đến hạn"
+  },
+  "theme": {
+    "message": "Chủ đề"
+  },
+  "graphite": {
+    "message": "Than chì"
+  },
+  "navy": {
+    "message": "Xanh đậm"
+  },
+  "pine": {
+    "message": "Xanh thông"
+  },
+  "black": {
+    "message": "Đen"
+  },
+  "follow": {
+    "message": "Theo hệ thống"
+  },
+  "hold": {
+    "message": "Nhấn giữ để xem bản gốc"
+  },
+  "retry": {
+    "message": "Thử lại"
+  },
+  "reset": {
+    "message": "Đặt lại"
+  },
+  "forced": {
+    "message": "Độ tương phản cao đang bật. Sổ làm việc giữ nguyên giao diện ban đầu."
+  },
+  "followingLight": {
+    "message": "Hệ thống đang ở chế độ sáng. Màu tối sẽ trở lại khi hệ thống chuyển sang chế độ tối."
+  },
+  "openExcel": {
+    "message": "Mở hoặc tải lại sổ làm việc Excel để xem thay đổi."
+  },
+  "loadFailed": {
+    "message": "Không tải được"
+  },
+  "saveFailed": {
+    "message": "Chưa lưu thay đổi"
+  },
+  "loading": {
+    "message": "Đang tải…"
+  },
+  "saving": {
+    "message": "Đang lưu…"
+  },
+  "saved": {
+    "message": "Đã lưu trên máy"
+  },
+  "helpTitle": {
+    "message": "Cách dùng CellDusk"
+  },
+  "how": {
+    "message": "Mở sổ làm việc trong Excel trên web. Chế độ tối thay đổi toàn bộ giao diện, kể cả màu tô và biểu đồ. Nhấn giữ nút hình con mắt để xem màu gốc trong thẻ này."
+  },
+  "precision": {
+    "message": "Làm tối dải băng và giữ nguyên màu của trang tính. Một số trang tính nhúng không có dải băng."
+  },
+  "auto": {
+    "message": "Dùng giao diện đã chọn khi hệ thống ở chế độ tối. Trở về màu gốc khi hệ thống ở chế độ sáng."
+  },
+  "keys": {
+    "message": "Phím tắt"
+  },
+  "howKeys": {
+    "message": "Trong Chrome, mở Tiện ích mở rộng › Phím tắt để đặt phím bật tắt hoặc chuyển lần lượt giữa các chế độ."
+  },
+  "local": {
+    "message": "Cài đặt được lưu trong hồ sơ Chrome này. Tệp, giao diện của người khác và màu khi in đều giữ nguyên."
+  },
+  "guide": {
+    "message": "Hướng dẫn"
+  },
+  "privacy": {
+    "message": "Quyền riêng tư"
+  },
+  "support": {
+    "message": "Báo lỗi"
+  }
+}

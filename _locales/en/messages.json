@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Dark Mode for Excel Online"
+  },
+  "description": {
+    "message": "Darken the sheet and ribbon in Excel on the web. Keep original cell colors on demand or hold to compare. Four free themes."
+  },
+  "toggleCommand": {
+    "message": "Switch between original colors and the last dark view"
+  },
+  "cycleCommand": {
+    "message": "Cycle through Dark, Ribbon only and Original"
+  },
+  "help": {
+    "message": "Help"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "appearance": {
+    "message": "Appearance"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "ribbon": {
+    "message": "Ribbon only"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "sample": {
+    "message": "Sample worksheet"
+  },
+  "project": {
+    "message": "Project"
+  },
+  "hours": {
+    "message": "Hours"
+  },
+  "status": {
+    "message": "Status"
+  },
+  "design": {
+    "message": "Design"
+  },
+  "onTrack": {
+    "message": "On track"
+  },
+  "review": {
+    "message": "Review"
+  },
+  "due": {
+    "message": "Due"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "graphite": {
+    "message": "Graphite"
+  },
+  "navy": {
+    "message": "Navy"
+  },
+  "pine": {
+    "message": "Pine"
+  },
+  "black": {
+    "message": "Black"
+  },
+  "follow": {
+    "message": "Follow system"
+  },
+  "hold": {
+    "message": "Hold to see original"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "forced": {
+    "message": "High contrast is on. The workbook keeps its original appearance."
+  },
+  "followingLight": {
+    "message": "Your system is in light mode. Dark colors will return with dark mode."
+  },
+  "openExcel": {
+    "message": "Open or reload an Excel workbook to see the effect."
+  },
+  "loadFailed": {
+    "message": "Couldn’t load settings"
+  },
+  "saveFailed": {
+    "message": "Changes not saved"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "saving": {
+    "message": "Saving…"
+  },
+  "saved": {
+    "message": "Saved locally"
+  },
+  "helpTitle": {
+    "message": "Using CellDusk"
+  },
+  "how": {
+    "message": "Open a workbook in Excel on the web. Dark changes the whole view, including fills and charts. Hold the eye button to check this tab in its original colors."
+  },
+  "precision": {
+    "message": "Darken the toolbar and leave the sheet colors alone. Some embedded views have no ribbon."
+  },
+  "auto": {
+    "message": "Use your chosen view when the system is dark. Switch back to original colors when it’s light."
+  },
+  "keys": {
+    "message": "Keyboard shortcuts"
+  },
+  "howKeys": {
+    "message": "In Chrome, go to Extensions › Keyboard shortcuts to set keys for toggling or cycling views."
+  },
+  "local": {
+    "message": "Settings stay in this Chrome profile. The file, shared view and print colors stay unchanged."
+  },
+  "guide": {
+    "message": "Guide"
+  },
+  "privacy": {
+    "message": "Privacy"
+  },
+  "support": {
+    "message": "Report an issue"
+  }
+}

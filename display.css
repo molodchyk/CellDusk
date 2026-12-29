@@ -1,0 +1,19 @@
+/* Limit the transformation to the screen. The default print surface, forced
+   colors and unrelated Microsoft pages must stay under the site's control. */
+svg[data-celldusk-defs="v1"] {
+  position: absolute !important;
+  width: 0 !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+@media screen and (forced-colors: none) {
+  html[data-celldusk-mode="dark"] {
+    filter: url("#celldusk-v1-tones") !important;
+    background-color: white !important;
+  }
+  html[data-celldusk-mode="ribbon"] :is(#Ribbon, #AdditionalBars, #Header, #Footer) {
+    filter: url("#celldusk-v1-tones") !important;
+    background-color: white !important;
+  }
+}

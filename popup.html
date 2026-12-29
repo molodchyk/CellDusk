@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>CellDusk</title>
+  <link rel="icon" href="assets/icon-32.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img width="30" height="30" src="assets/mark.png" alt="">
+      <h1>CellDusk</h1>
+      <button id="help" type="button" class="icon" data-label="help" aria-expanded="false" aria-controls="helpPanel"><i data-icon="help"></i></button>
+    </header>
+    <section id="controls">
+      <fieldset id="modes" class="segments" data-label="appearance" disabled>
+        <label><input type="radio" name="mode" value="dark"><i data-icon="moon"></i><span data-copy="dark"></span></label>
+        <label><input type="radio" name="mode" value="ribbon"><i data-icon="ribbon"></i><span data-copy="ribbon"></span></label>
+        <label><input type="radio" name="mode" value="original"><i data-icon="sun"></i><span data-copy="original"></span></label>
+      </fieldset>
+      <div id="preview" data-view="dark" data-theme="graphite">
+        <table data-label="sample">
+          <colgroup><col class="index"><col class="first"><col class="second"><col class="third"></colgroup>
+          <thead><tr><td></td><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td data-copy="project"></td><td data-copy="hours"></td><td data-copy="status"></td></tr>
+            <tr><th scope="row">2</th><td data-copy="design"></td><td id="selected">12</td><td class="good" data-copy="onTrack"></td></tr>
+            <tr><th scope="row">3</th><td data-copy="review"></td><td>8</td><td class="due" data-copy="due"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="row heading"><h2 id="theme" data-copy="theme"></h2><span id="currentTheme"></span></div>
+      <fieldset class="swatches" id="swatches" aria-labelledby="theme" disabled>
+        <label data-theme="graphite"><input type="radio" name="theme" value="graphite" data-label="graphite"><span aria-hidden="true">Aa</span></label>
+        <label data-theme="navy"><input type="radio" name="theme" value="navy" data-label="navy"><span aria-hidden="true">Aa</span></label>
+        <label data-theme="pine"><input type="radio" name="theme" value="pine" data-label="pine"><span aria-hidden="true">Aa</span></label>
+        <label data-theme="black"><input type="radio" name="theme" value="black" data-label="black"><span aria-hidden="true">Aa</span></label>
+      </fieldset>
+      <label class="row follow"><span data-copy="follow"></span><input id="follow" type="checkbox" role="switch" disabled></label>
+      <button id="peek" type="button" disabled><i data-icon="eye"></i><span data-copy="hold"></span></button>
+      <p class="notice" id="context" role="status" hidden></p>
+      <footer>
+        <div class="status" role="status" aria-live="polite"><i data-icon="check"></i><span id="save"></span></div>
+        <button type="button" id="retry" data-copy="retry" hidden></button>
+        <button id="reset" type="button" disabled><i data-icon="reset"></i><span data-copy="reset"></span></button>
+      </footer>
+    </section>
+    <section id="helpPanel" hidden>
+      <h2 data-copy="helpTitle"></h2>
+      <p data-copy="how"></p>
+      <h3 data-copy="ribbon"></h3><p data-copy="precision"></p>
+      <h3 data-copy="follow"></h3><p data-copy="auto"></p>
+      <h3 data-copy="keys"></h3><p data-copy="howKeys"></p>
+      <p id="local" data-copy="local"></p>
+      <nav>
+        <a data-copy="guide" href="https://github.com/molodchyk/CellDusk#readme" target="_blank" rel="noopener noreferrer"></a>
+        <a data-copy="privacy" href="https://github.com/molodchyk/CellDusk/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer"></a>
+        <a data-copy="support" href="https://github.com/molodchyk/CellDusk/issues" target="_blank" rel="noopener noreferrer"></a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

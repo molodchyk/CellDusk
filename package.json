@@ -1,0 +1,35 @@
+{
+  "name": "celldusk",
+  "description": "A local dark mode for Excel on the web with an instant original-color check.",
+  "version": "1.0.0",
+  "license": "GPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "repository": "https://github.com/molodchyk/CellDusk",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs && node scripts/demo.mjs",
+    "package": "npm test && npm run build",
+    "test:browser": "node test/browser.mjs",
+    "test:toolbar": "node test/toolbar.mjs",
+    "test:accessibility": "node test/accessibility.mjs",
+    "icons": "node scripts/icons.mjs",
+    "test:live": "node test/live.mjs",
+    "test:locales": "node test/locales.mjs",
+    "test:reopen": "node test/reopen.mjs",
+    "test:feedback": "node test/feedback.mjs",
+    "test:demo": "node test/demo.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "jszip": "3.10.1",
+    "lucide": "0.577.0",
+    "playwright": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}

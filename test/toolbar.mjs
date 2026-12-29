@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict'
+import {launch,mode,sleep,shot,difference} from './kit.mjs'
+import {sheet,intercept,parent,view,grid} from './fixture.mjs'
+import {action} from './action.mjs'
+const app=await launch()
+const {context,report,errors,worker}=app
+const result={}
+try{
+  const blocked=await intercept(context)
+  const other=await sheet(context,view)
+  const {page,frame}=await sheet(context,parent)
+  const baseline=await shot(page,'toolbar-baseline')
+  const a=await action(app,page)
+  result.properties=await a.metrics()
+  console.log(result.properties)
+  assert(result.properties.connected)
+  assert(result.properties.width>=375 && result.properties.width<=395)
+  assert(result.properties.totalHeight<=result.properties.height+1)
+  await a.screenshot()
+  await a.click('[value="ribbon"]')
+  await mode(frame,'ribbon')
+  await mode(other.frame,'ribbon')
+  const limited=await shot(page,'toolbar-ribbon')
+  await a.screenshot('-ribbon')
+  await a.click('[value="dark"]')
+  await mode(frame,'dark')
+  await mode(other.frame,'dark')
+  const storage=()=>worker.evaluate(()=>chrome.storage.local.get(null))
+  const before=await storage()
+  await a.pointer('mousePressed','#peek')
+  await mode(frame,'original')
+  const held=await shot(page,'toolbar-held')
+  await a.screenshot('-held')
+  assert.equal((await other.frame.locator('html').getAttribute('data-celldusk-mode')),'dark')
+  assert.deepEqual(await storage(),before)
+  await sleep(3500)
+  assert.equal(await frame.locator('html').getAttribute('data-celldusk-mode'),null)
+  await a.pointer('mouseReleased','#peek')
+  await mode(frame,'dark')
+  const restored=await shot(page,'toolbar-restored')
+  result.originalGrid=difference(limited,held,grid)
+  result.darkGrid=difference(baseline,held,grid)
+  result.released=difference(baseline,restored)
+  assert.equal(result.originalGrid.changed,0)
+  assert(result.darkGrid.percent>95)
+  assert.equal(result.released.changed,0)
+  await a.run(()=>document.getElementById('peek').focus())
+  for(const key of ['Space','Enter']){
+    const input={code:key,key:key==='Space'?' ':key,windowsVirtualKeyCode:key==='Space'?32:13}
+    await a.send('Input.dispatchKeyEvent',{type:'keyDown',...input})
+    await mode(frame,'original')
+    await a.send('Input.dispatchKeyEvent',{type:'keyUp',...input})
+    await mode(frame,'dark')
+    await sleep(200)
+    assert.equal(await frame.locator('html').getAttribute('data-celldusk-mode'),'dark')
+  }
+  await a.pointer('mousePressed','#peek')
+  await mode(frame,'original')
+  await a.close()
+  await mode(frame,'dark')
+  assert.deepEqual(before,await storage())
+  assert.deepEqual(blocked,[])
+  assert.deepEqual(errors,[])
+  result.pass=true
+  console.log('Real action popup, tab-scoped hold, both keyboard keys, close and release passed',result.darkGrid)
+}finally{await report('toolbar',result);await context.close()}

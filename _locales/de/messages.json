@@ -1,0 +1,137 @@
+{
+  "name": {
+    "message": "CellDusk – Dunkelmodus für Excel Online"
+  },
+  "description": {
+    "message": "Dunkles Tabellenblatt und Menüband in Excel im Web. Zellfarben bei Bedarf im Original prüfen. Vier kostenlose Designs."
+  },
+  "toggleCommand": {
+    "message": "Zwischen Originalfarben und letzter dunkler Ansicht wechseln"
+  },
+  "cycleCommand": {
+    "message": "Zwischen Dunkel, Nur Menüband und Original wechseln"
+  },
+  "help": {
+    "message": "Hilfe"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "appearance": {
+    "message": "Ansicht"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "ribbon": {
+    "message": "Nur Menüband"
+  },
+  "original": {
+    "message": "Original"
+  },
+  "sample": {
+    "message": "Beispieltabelle"
+  },
+  "project": {
+    "message": "Projekt"
+  },
+  "hours": {
+    "message": "Stunden"
+  },
+  "status": {
+    "message": "Status"
+  },
+  "design": {
+    "message": "Design"
+  },
+  "onTrack": {
+    "message": "Im Plan"
+  },
+  "review": {
+    "message": "Prüfung"
+  },
+  "due": {
+    "message": "Fällig"
+  },
+  "theme": {
+    "message": "Design"
+  },
+  "graphite": {
+    "message": "Graphit"
+  },
+  "navy": {
+    "message": "Nachtblau"
+  },
+  "pine": {
+    "message": "Kiefer"
+  },
+  "black": {
+    "message": "Schwarz"
+  },
+  "follow": {
+    "message": "Systemdesign folgen"
+  },
+  "hold": {
+    "message": "Für Original gedrückt halten"
+  },
+  "retry": {
+    "message": "Erneut versuchen"
+  },
+  "reset": {
+    "message": "Zurücksetzen"
+  },
+  "forced": {
+    "message": "Der Kontrastmodus ist aktiv. Die Ansicht der Arbeitsmappe bleibt unverändert."
+  },
+  "followingLight": {
+    "message": "Dein System ist im hellen Modus. Sobald es zum dunklen Modus wechselt, wird die Tabelle wieder dunkel."
+  },
+  "openExcel": {
+    "message": "Öffne eine Excel-Arbeitsmappe oder lade sie neu."
+  },
+  "loadFailed": {
+    "message": "Laden fehlgeschlagen"
+  },
+  "saveFailed": {
+    "message": "Nicht gespeichert"
+  },
+  "loading": {
+    "message": "Lädt…"
+  },
+  "saving": {
+    "message": "Speichert…"
+  },
+  "saved": {
+    "message": "Lokal gespeichert"
+  },
+  "helpTitle": {
+    "message": "So geht’s"
+  },
+  "how": {
+    "message": "Öffne eine Arbeitsmappe in Excel im Web. „Dunkel“ ändert auch die Darstellung von Füllfarben und Diagrammen. Halte die Taste mit dem Auge gedrückt, um diesen Tab im Original zu sehen."
+  },
+  "precision": {
+    "message": "Das Menüband wird dunkel. Die Farben im Blatt bleiben erhalten. Manche eingebetteten Ansichten haben kein Menüband."
+  },
+  "auto": {
+    "message": "Bei dunklem Systemdesign gilt deine Auswahl. Bei hellem Systemdesign siehst du die Originalfarben."
+  },
+  "keys": {
+    "message": "Tastenkürzel"
+  },
+  "howKeys": {
+    "message": "In Chrome unter „Erweiterungen › Tastenkombinationen“ kannst du Tasten zum Umschalten und Wechseln der Ansicht festlegen."
+  },
+  "local": {
+    "message": "Die Einstellungen bleiben in diesem Chrome-Profil. Datei, Ansicht anderer Personen und Druckfarben bleiben unverändert."
+  },
+  "guide": {
+    "message": "Anleitung"
+  },
+  "privacy": {
+    "message": "Datenschutz"
+  },
+  "support": {
+    "message": "Fehler melden"
+  }
+}

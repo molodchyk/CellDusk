@@ -1,0 +1,66 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "__MSG_name__",
+  "short_name": "CellDusk",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "minimum_chrome_version": "124",
+  "incognito": "not_allowed",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_name__",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png",
+      "48": "assets/icon-48.png",
+      "128": "assets/icon-128.png"
+    }
+  },
+  "commands": {
+    "toggle-mode": {
+      "description": "__MSG_toggleCommand__"
+    },
+    "cycle-mode": {
+      "description": "__MSG_cycleCommand__"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.officeapps.live.com/x/*",
+        "https://*.officeapps.live.com/suite/StaticLoad.aspx*"
+      ],
+      "include_globs": [
+        "https://officeapps.live.com/*",
+        "https://excel.officeapps.live.com/*",
+        "https://*-excel.officeapps.live.com/*",
+        "https://*.excel.officeapps.live.com/*"
+      ],
+      "all_frames": true,
+      "css": [
+        "display.css"
+      ],
+      "js": [
+        "display.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'none'"
+  }
+}

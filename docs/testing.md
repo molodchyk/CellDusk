@@ -1,0 +1,23 @@
+# Verifying CellDusk
+
+Run `npm ci --ignore-scripts`, `npm run package` and `npx playwright install chromium`. The browser tests use the locked Playwright version with Chromium in headless mode. The toolbar check requires a Chromium release with the action popup API enabled. The tests launch isolated profiles and never reuse a personal Chrome profile.
+
+| Command | Scope |
+| --- | --- |
+| npm test | Color math, storage recovery, normalization, last view, multiple writers and mode precedence. |
+| npm run test:browser | Local fixtures, delegated frame, negative host cases, simulated typing and selection, unchanged canvas, original print, forced colors, failure and retry. |
+| npm run test:toolbar | Mouse, Space, Enter and close during comparison on the native toolbar popup with two workbook tabs. |
+| npm run test:accessibility | Automated axe checks and keyboard focus in eight popup states. |
+| npm run test:locales | Names and copy as loaded by Chrome, native actions and three widths for each locale. |
+| npm run test:reopen | Save, close the entire browser, reopen the same test profile and verify the preferences. |
+| npm run test:demo | Offline HTML at six widths, no network requests, concurrent edits and recovery across a full browser restart. |
+| npm run test:live | Optional network check of Microsoft’s public Financial Sample in both the standalone and embedded Office viewer. |
+| npm run test:feedback | Optional actual removal of a disposable development installation. Verifies the production route with all outgoing writes blocked. No test response is sent. |
+
+Each suite writes results to `output/browser` unless `CELLDUSK_OUTPUT` selects a different path. Set `CELLDUSK_EXTENSION` to an extracted release to test it directly. The restart tests create new temporary profile directories for inspection. Live checks can fail if the public workbook is unavailable or hosted differently. A signed-in editor is a separate manual check. Use only a disposable workbook and verify typing, selection, formula entry and printing.
+
+## Fixtures
+
+The example workbook is a tiny, fictional schedule. It contains no personal records, macros, web queries or external references. The totals are 100 hours planned, 71 logged and 29 left. It can be regenerated with Python and XlsxWriter by running `python scripts/workbook.py`. The HTML preview and workbook are separate from the Chrome ZIP.
+
+The browser test fixtures use intercepted Office-style URLs and a small canvas. They exercise the extension without requesting a private file. The signed-out network checks visit the actual Microsoft viewer and compare the rendered area inside a real Excel frame. Only browser test code examines screenshots or the test canvas.
